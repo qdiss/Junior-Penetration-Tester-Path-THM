@@ -1,7 +1,7 @@
-# [Room Name] — Writeup
+# [Room Name] - Writeup
 
-**Path:** Jr Penetration Tester → [Module Name]
-**Room:** [link to the TryHackMe room]
+**Path:** Jr Penetration Tester → [Module Name]  
+**Room:** [link to the TryHackMe room]  
 **Target type:** (web app / network host / Active Directory / etc.)
 
 ## Overview & Objectives
@@ -11,7 +11,7 @@ recruitment portal, ending in RCE").
 
 ## Methodology / Steps
 
-The approach taken, in order — not just the commands, but *why* each step followed from the
+The approach taken, in order - not just the commands, but *why* each step followed from the
 last. Structure this the way you'd structure a real engagement:
 
 1. Reconnaissance & enumeration
@@ -36,5 +36,5 @@ What this room taught you, what tools/techniques it reinforced, and what you'd d
 next time.
 
 ---
-*No flags, answers, or credentials from the room are published here, per TryHackMe's rules —
+*No flags, answers, or credentials from the room are published here, per TryHackMe's rules -
 this writeup is about method and reasoning.*
