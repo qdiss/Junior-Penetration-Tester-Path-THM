@@ -84,14 +84,21 @@ Filled in as modules are completed. Planned coverage, based on the path's struct
 Updated as I use them. Expected across the path: Nmap, Gobuster/Feroxbuster, Burp Suite,
 Metasploit, Hydra, Nikto, Python, and standard Linux pentesting tooling.
 
-## Certificates and Additional Training
+## Certifications
 
-| Course | Provider | Status |
+| Certification | Provider | Status |
 |---|---|---|
-| Jr Penetration Tester learning path | TryHackMe | In progress |
-| SOC Level 1 learning path | TryHackMe | Completed, certificate |
-| Cyber Security 101 learning path | TryHackMe | Completed, certificate |
-| Pre Security learning path | TryHackMe | Completed, certificate |
+| SAL1 - Security Analyst Level 1 | TryHackMe | Completed, [certificate](https://assets.tryhackme.com/certification-certificate/6b173bb77a8b12a1beea5465.pdf) |
+| PT1 - Jr Penetration Tester | TryHackMe | In Progress |
+
+## Learning Paths (TryHackMe)
+
+| Learning Path | Provider | Status |
+|---|---|---|
+| Jr Penetration Tester | TryHackMe | In progress |
+| SOC Level 1 | TryHackMe | Completed, [certificate](https://tryhackme.com/certificate/THM-YBGH0ECPKD) |
+| Cyber Security 101 | TryHackMe | Completed, [certificate](https://tryhackme.com/certificate/THM-YCRPPFTLAI) |
+| Pre Security | TryHackMe | Completed, [certificate](https://tryhackme.com/certificate/THM-B7V308QP0O) |
 
 ## Repository Structure
 
