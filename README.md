@@ -1,4 +1,4 @@
-# Adis Klobodanović — Jr Penetration Tester Portfolio
+# Adis Klobodanović - Jr Penetration Tester Portfolio
 
 I'm a software engineer moving into security. This repository holds my work from the
 TryHackMe Jr Penetration Tester path: guided pentests, vulnerability writeups, and attack-chain
@@ -9,7 +9,7 @@ reports written the way I would write them on the job.
 | **Target role** | Junior Penetration Tester / Offensive Security (also open to SOC Analyst, IT/sysadmin, frontend roles) |
 | **Based in** | Zenica, Bosnia and Herzegovina. Looking for roles in Austria (primarily Graz) |
 | **Languages** | Bosnian (native), English (C1), German (learning) |
-| **Progress** | In progress — Jr Penetration Tester path (18 modules, 98 hands-on labs) |
+| **Progress** | In progress - Jr Penetration Tester path (18 modules, 98 hands-on labs) |
 | **Related work** | See my [SOC Analyst portfolio](https://github.com/qdiss/SOC-Level-1-Path-THM) for blue-team writeups |
 
 ## About Me
@@ -17,24 +17,24 @@ reports written the way I would write them on the job.
 My background is in software engineering (Linux, Nginx, PostgreSQL). I'm building toward a
 career in offensive security, starting from the attacker side with TryHackMe's Jr Penetration
 Tester path after completing the SOC Level 1 path on the blue-team side. Understanding both
-sides is deliberate — it makes for better detections and better pentest reports alike.
+sides is deliberate - it makes for better detections and better pentest reports alike.
 
 ## How This Repository Works
 
 Every completed room has its own folder with a `README.md` writeup, following the same layout
 so they're quick to scan:
 
-- **Overview & objectives** — what the room was about
-- **Methodology / steps** — what I did and why, not just the commands
-- **Findings** — vulnerabilities identified, with severity
-- **Remediation** — what I'd recommend to the client
-- **Takeaways & skills** — what I learned
+- **Overview & objectives** - what the room was about
+- **Methodology / steps** - what I did and why, not just the commands
+- **Findings** - vulnerabilities identified, with severity
+- **Remediation** - what I'd recommend to the client
+- **Takeaways & skills** - what I learned
 
 The template is in [`WRITEUP-TEMPLATE.md`](./WRITEUP-TEMPLATE.md). I don't publish flags,
-answers, or credentials from any room, per TryHackMe's rules — the writeups are about method
+answers, or credentials from any room, per TryHackMe's rules - the writeups are about method
 and reasoning.
 
-## Progress — TryHackMe Jr Penetration Tester
+## Progress - TryHackMe Jr Penetration Tester
 
 | # | Module | Status |
 |---|--------|--------|
@@ -63,21 +63,21 @@ and reasoning.
 |---|---|
 | [Guided Pentest: Web](./02-penetration-testing-foundations/guided-pentest-web/) | Chained an IDOR, a weak password reset, and a file upload filter bypass into full RCE against a recruitment portal |
 
-*(More rows get added here as rooms are completed — same format as the SOC repo's Featured Work table.)*
+*(More rows get added here as rooms are completed - same format as the SOC repo's Featured Work table.)*
 
 ## Skills
 
 Filled in as modules are completed. Planned coverage, based on the path's structure:
 
-- **Methodology & recon** — pentest frameworks, the Cyber Kill Chain, passive/active reconnaissance, Nmap
-- **Web application testing** — content discovery, Burp Suite, SQLi, XSS, CSRF, SSRF, IDOR, broken auth, file inclusion, command injection, API testing, OWASP Top 10 (2025)
-- **Password attacks** — wordlists, Hydra, offline cracking
-- **Exploitation** — Metasploit, shells & listeners, payload generation
-- **Privilege escalation** — Linux and Windows privesc, enumeration and automation
-- **Active Directory** — AD authentication, enumeration, credential harvesting, lateral movement
-- **Specialized domains** — wireless, mobile, cloud, LLM pentesting, DevSecOps
-- **Scripting** — Python for pentesting automation
-- **Reporting** — threat modeling, scoping, report writing, re-testing
+- **Methodology & recon** - pentest frameworks, the Cyber Kill Chain, passive/active reconnaissance, Nmap
+- **Web application testing** - content discovery, Burp Suite, SQLi, XSS, CSRF, SSRF, IDOR, broken auth, file inclusion, command injection, API testing, OWASP Top 10 (2025)
+- **Password attacks** - wordlists, Hydra, offline cracking
+- **Exploitation** - Metasploit, shells & listeners, payload generation
+- **Privilege escalation** - Linux and Windows privesc, enumeration and automation
+- **Active Directory** - AD authentication, enumeration, credential harvesting, lateral movement
+- **Specialized domains** - wireless, mobile, cloud, LLM pentesting, DevSecOps
+- **Scripting** - Python for pentesting automation
+- **Reporting** - threat modeling, scoping, report writing, re-testing
 
 ## Tools
 
@@ -125,4 +125,4 @@ module's rooms as a checklist; every completed room gets its own subfolder with 
 ## Contact
 
 I'm looking for a junior penetration tester / offensive security role (or SOC analyst / IT
-roles). You can reach me via LinkedIn or email — links in my other repos / CV.
+roles). You can reach me via LinkedIn or email - links in my other repos / CV.
